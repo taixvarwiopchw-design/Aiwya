@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تم الإكمال بنجاح</title>
+    <style>
+        /* إعدادات الخلفية والصفحة */
+        body {
+            background-color: #FFD700; /* أصفر ملكي */
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* كارت المحتوى */
+        .card {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 350px;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        /* الصورة التي طلبتها */
+        .main-img {
+            width: 140px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        /* --- أنميشن إشارة الصح (SVG) --- */
+        .checkmark-wrapper {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+        }
+
+        .checkmark {
+            width: 80px;
+            height: 80px;
+            display: block;
+            stroke-width: 5;
+            stroke: #4CAF50; /* لون أخضر نجاح */
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            fill: none;
+        }
+
+        /* حركة رسم الدائرة */
+        .checkmark-circle {
+            stroke-dasharray: 166;
+            stroke-dashoffset: 166;
+            animation: drawCircle 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+        }
+
+        /* حركة رسم خط الصح */
+        .checkmark-check {
+            stroke-dasharray: 48;
+            stroke-dashoffset: 48;
+            animation: drawCheck 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.7s forwards;
+        }
+
+        /* تعريف الحركات */
+        @keyframes drawCircle {
+            100% { stroke-dashoffset: 0; }
+        }
+
+        @keyframes drawCheck {
+            100% { stroke-dashoffset: 0; }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* نصوص توضيحية */
+        h1 { color: #333; font-size: 24px; margin: 10px 0; }
+        p { color: #777; margin: 0; font-size: 16px; }
+
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="https://i.ibb.co/v6x4QtmJ/516479509-1314959147297515-1216252998592852072-n-1.png" alt="Task" class="main-img">
+
+        <div class="checkmark-wrapper">
+            <svg class="checkmark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52">
+                <circle class="checkmark-circle" cx="26" cy="26" r="23" />
+                <path class="checkmark-check" d="M14.1 27.2l7.1 7.2 16.7-16.8" />
+            </svg>
+        </div>
+
+        <h1>تمت المهمة!</h1>
+        <p>تم اكمال مهمة.</p>
+    </div>
+
+</body>
+</html>
